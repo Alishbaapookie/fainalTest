@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shoe Store - E-Commerce Homepage</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 font-sans text-gray-900">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between h-16 items-center">
+        <div class="flex items-center space-x-8">
+          <a href="#" class="text-2xl font-bold text-gray-800">ShoeStore</a>
+          <div class="hidden md:flex space-x-6">
+            <a href="#" class="text-gray-600 hover:text-gray-900">Home</a>
+            <a href="#" class="text-gray-600 hover:text-gray-900">Men</a>
+            <a href="#" class="text-gray-600 hover:text-gray-900">Women</a>
+            <a href="#" class="text-gray-600 hover:text-gray-900">Kids</a>
+            <a href="#" class="text-gray-600 hover:text-gray-900">Sale</a>
+          </div>
+        </div>
+        <div class="flex items-center space-x-6">
+          <button aria-label="Search" class="text-gray-600 hover:text-gray-900 focus:outline-none">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" >
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 1116.65 16.65z" />
+            </svg>
+          </button>
+          <button aria-label="User Account" class="text-gray-600 hover:text-gray-900 focus:outline-none">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" >
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A13.937 13.937 0 0112 15c2.21 0 4.31.58 6.122 1.59M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+          </button>
+          <button aria-label="Shopping Cart" class="text-gray-600 hover:text-gray-900 focus:outline-none relative">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" >
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13l-1.35 2.7a1 1 0 00.9 1.5h12.53M7 13L5.4 5M16 21a1 1 0 11-2 0 1 1 0 012 0zm-7 0a1 1 0 11-2 0 1 1 0 012 0z" />
+            </svg>
+            <span class="absolute rounded-full bg-red-600 text-white text-xs w-5 h-5 top-0 right-0 flex items-center justify-center">3</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Banner -->
+  <section class="bg-gradient-to-r from-purple-600 via-indigo-700 to-blue-700 text-white p-8 md:p-16 rounded-b-3xl shadow-lg max-w-7xl mx-auto mt-6">
+    <div class="md:flex md:items-center md:justify-between">
+      <div class="md:w-1/2 mb-8 md:mb-0">
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">Step Into Style</h1>
+        <p class="mt-4 text-lg max-w-lg">Up to 15% off on all new sneaker collections. Limited time offer, get your perfect fit today.</p>
+        <a href="#" class="inline-block mt-6 bg-white text-purple-700 font-semibold px-6 py-3 rounded-lg shadow hover:bg-gray-100 transition">Shop Now</a>
+      </div>
+      <div class="md:w-1/2 flex justify-center">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/381d9824-b526-4d7e-8bbb-2440b34f3f62.png" alt="Men's sporty sneaker with white sole on clean white background" class="rounded-lg shadow-lg max-w-full h-auto" onerror="this.onerror=null; this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/dc9c565b-7ede-43ff-8c39-72a035ed9d3f.png';" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Flash Sales -->
+  <section class="max-w-7xl mx-auto p-6 mt-10 bg-white rounded-lg shadow">
+    <div class="flex justify-between items-center mb-4">
+      <h2 class="text-xl font-semibold text-gray-800">Flash Sales</h2>
+      <div class="flex space-x-3 text-sm text-gray-500 select-none">
+        <span class="cursor-pointer hover:text-purple-600 transition">30m</span>
+        <span class="cursor-pointer hover:text-purple-600 transition">1h</span>
+        <span class="cursor-pointer hover:text-purple-600 transition">6h</span>
+        <span class="cursor-pointer hover:text-purple-600 transition">12h</span>
+      </div>
+    </div>
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-6">
+      <div class="flex flex-col items-center bg-gray-50 p-4 rounded-lg shadow hover:shadow-md transition cursor-pointer">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/268405a6-cae7-410e-a2f2-0e9df66a08ef.png" alt="Pair of vibrant red running shoes on white background" class="w-32 h-32 object-contain mb-3" onerror="this.onerror=null; this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e0b67a8d-5b04-4ab4-8618-751458e4b133.png';" />
+        <h3 class="text-sm font-semibold text-gray-800 mb-1">Velocity Red Runner</h3>
+        <div class="flex items-center mb-2 space-x-1">
+          <svg class="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927a1 1 0 011.902 0l1.286 3.953 4.143.003a1 1 0 01.58 1.805l-3.543 2.564 1.287 3.954a1 1 0 01-1.538 1.106L10 13.348l-3.264 2.964a1 1 0 01-1.538-1.106l1.287-3.954-3.543-2.564a1 1 0 01.58-1.805l4.143-.003 1.286-3.953z"></path></svg>
+          <span class="text-xs font-medium text-gray-700">4.8</span>
+          <span class="text-xs text-gray-500">(120)</span>
+        </div>
+        <span class="text-purple-600 font-bold text-lg">$85.00</span>
+      </div>
+      <div class="flex flex-col items-center bg-gray-50 p-4 rounded-lg shadow hover:shadow-md transition cursor-pointer">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/daf90421-1311-43ad-8af1-5b011a904c5f.png" alt="Blue casual sneakers with white laces on white background" class="w-32 h-32 object-contain mb-3" onerror="this.onerror=null; this.src='https://placehold.co/150x150?text=Image+not+available';" />
+        <h3 class="text-sm font-semibold text-gray-800 mb-1">Skyline Casuals</h3>
+        <div class="flex items-center mb-2 space-x-1">
+          <svg class="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927a1 1 0 011.902 0l1.286 3.953 4.143.003a1 1 0 01.58 1.805l-3.543 2.564 1.287 3.954a1 1 0 01-1.538 1.106L10 13.348l-3.264 2.964a1 1 0 01-1.538-1.106l1.287-3.954-3.543-2.564a1 1 0 01.58-1.805l4.143-.003 1.286-3.953z"></path></svg>
+          <span class="text-xs font-medium text-gray-700">4.5</span>
+          <span class="text-xs text-gray-500">(98)</span>
+        </div>
+        <span class="text-purple-600 font-bold text-lg">$72.00</span>
+      </div>
+      <div class="flex flex-col items-center bg-gray-50 p-4 rounded-lg shadow hover:shadow-md transition cursor-pointer">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c50a63c6-61cd-4612-b024-a25d5026147e.png" alt="Colorful kids' sport shoes on white background" class="w-32 h-32 object-contain mb-3" onerror="this.onerror=null; this.src='https://placehold.co/150x150?text=Image+not+available';" />
+        <h3 class="text-sm font-semibold text-gray-800 mb-1">Sprint Junior</h3>
+        <div class="flex items-center mb-2 space-x-1">
+          <svg class="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927a1 1 0 011.902 0l1.286 3.953 4.143.003a1 1 0 01.58 1.805l-3.543 2.564 1.287 3.954a1 1 0 01-1.538 1.106L10 13.348l-3.264 2.964a1 1 0 01-1.538-1.106l1.287-3.954-3.543-2.564a1 1 0 01.58-1.805l4.143-.003 1.286-3.953z"></path></svg>
+          <span class="text-xs font-medium text-gray-700">4.6</span>
+          <span class="text-xs text-gray-500">(45)</span>
+        </div>
+        <span class="text-purple-600 font-bold text-lg">$55.00</span>
+      </div>
+      <div class="flex flex-col items-center bg-gray-50 p-4 rounded-lg shadow hover:shadow-md transition cursor-pointer">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d011f7e9-a689-48cc-a1f2-ca7317415ccb.png" alt="Elegant leather oxford shoes in brown on white background" class="w-32 h-32 object-contain mb-3" onerror="this.onerror=null; this.src='https://placehold.co/150x150?text=Image+not+available';" />
+        <h3 class="text-sm font-semibold text-gray-800 mb-1">Classic Brown Oxford</h3>
+        <div class="flex items-center mb-2 space-x-1">
+          <svg class="w-4 h-4 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927a1 1 0 011.902 0l1.286 3.953 4.143.003a1 1 0 01.58 1.805l-3.543 2.564 1.287 3.954a1 1 0 01-1.538 1.106L10 13.348l-3.264 2.964a1 1 0 01-1.538-1.106l1.287-3.954-3.543-2.564a1 1 0 01.58-1.805l4.143-.003 1.286-3.953z"></path></svg>
+          <span class="text-xs font-medium text-gray-700">4.9</span>
+          <span class="text-xs text-gray-500">(82)</span>
+        </div>
+        <span class="text-purple-600 font-bold text-lg">$110.00</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Best Selling Products -->
+  <section class="max-w-7xl mx-auto p-6 mt-10">
+    <div class="flex justify-between items-center mb-4">
+      <h2 class="text-xl font-semibold text-gray-800">Best Selling Products</h2>
+      <button class="text-purple-600 font-semibold hover:underline focus:outline-none">See All</button>
+    </div>
+    <div class="flex space-x-8 overflow-x-auto pb-3 -mx-6 px-6 scrollbar-thin scrollbar-thumb-purple-600 scrollbar-track-gray-200">
+      
+      <div class="flex-shrink-0 max-w-xs bg-white p-4 rounded-lg shadow hover:shadow-lg transition cursor-pointer">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9e3e62a4-b116-4245-9f33-cf918c1454d3.png" alt="White high top sneakers on white background" class="w-48 h-48 object-contain mb-3 rounded" onerror="this.onerror=null; this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/cfaedd2b-8925-4e64-9860-4c0ef3d00a5e.png';" />
+        <h3 class="text-lg font-semibold text-gray-900 mb-1">Urban High Tops</h3>
+        <p class="text-purple-600 font-bold text-lg">$98.00</p>
+      </div>
+
+      <div class="flex-shrink-0 max-w-xs bg-white p-4 rounded-lg shadow hover:shadow-lg transition cursor-pointer">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5e380481-2a9a-4335-9a13-56bf5b5cea2c.png" alt="Black running shoes with red accents on white background" class="w-48 h-48 object-contain mb-3 rounded" onerror="this.onerror=null; this.src='https://placehold.co/200x200?text=Image+not+available';" />
+        <h3 class="text-lg font-semibold text-gray-900 mb-1">Night Racer 2000</h3>
+        <p class="text-purple-600 font-bold text-lg">$75.00</p>
+      </div>
+
+      <div class="flex-shrink-0 max-w-xs bg-white p-4 rounded-lg shadow hover:shadow-lg transition cursor-pointer">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/809796e9-a026-4972-8939-8092165c20bb.png" alt="Pink slip-on casual shoes on white background" class="w-48 h-48 object-contain mb-3 rounded" onerror="this.onerror=null; this.src='https://placehold.co/200x200?text=Image+not+available';" />
+        <h3 class="text-lg font-semibold text-gray-900 mb-1">Blush Comfort Slip-ons</h3>
+        <p class="text-purple-600 font-bold text-lg">$65.00</p>
+      </div>
+
+      <div class="flex-shrink-0 max-w-xs bg-white p-4 rounded-lg shadow hover:shadow-lg transition cursor-pointer">
+        <img src="data:image/jpeg;base64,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" alt="Brown men's classic loafers on white background" class="w-48 h-48 object-contain mb-3 rounded" onerror="this.onerror=null; this.src='https://placehold.co/200x200?text=Image+not+available';" />
+        <h3 class="text-lg font-semibold text-gray-900 mb-1">Heritage Loafers</h3>
+        <p class="text-purple-600 font-bold text-lg">$120.00</p>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- Browse by Category -->
+  <section class="max-w-7xl mx-auto p-6 mt-10 bg-white rounded-lg shadow">
+    <div class="mb-6">
+      <h2 class="text-xl font-semibold text-gray-800 mb-2">Browse by Category</h2>
+      <p class="text-gray-600 text-sm">Explore all styles and brands</p>
+    </div>
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-6">
+      <div class="flex flex-col items-center cursor-pointer hover:text-purple-600 transition">
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxATEhASEhIPFRISEhAQFRAVEBYQFRUSFhUWFhgVFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OGhAQFy0fHR0tLSstLS0tLS0tLS0tKy0tLS0tKy0rLSstLS0tLS03LSstLS0rNy0rLS0tKy0rKzcrK//AABEIAOEA4QMBIgACEQEDEQH/xAAcAAEAAAcBAAAAAAAAAAAAAAAAAQIDBAUHCAb/xABFEAACAQMBBAcDCAcGBwEAAAAAAQIDBBEhBRIxcQYHE0FRYZEigaEyQlJykrHBwiMzQ2KCotFTY3Oy4fEUFTSTo8PwCP/EABgBAQEBAQEAAAAAAAAAAAAAAAACAQME/8QAHBEBAQADAQEBAQAAAAAAAAAAAAECETEhEmFB/9oADAMBAAIRAxEAPwDeIAAAAAAAAAAAAAGC22nHNGsvGnUX8rA8B0i65dnW85U6UK1xOLcXKnuwp7y0a35PXmk0eZl17VXLELCml+9dNv4UzTtSzmuGq54fxI0oSWW4yXP8CtJ23XadeizirY4Xe6dypv7MoL7zYHRPpvZbQTVCbVRLMqFRblRLxxlqS802crUU/P0Zl+jm0lb3VtXlKUVRrU5ycdZbikt9JLjmO8sd+Ro262BQsrmNWnTqx+TUhCouUkmvvK5KgAAAAAAAAAAAAAAAAAAAAAAAAAAAC3vr6lRg6lapCnCPGc5KKXvYFwU7iaUJttJKMm23hJJatmuNv9b1tT3o2tOVeSyu0lmlTXqt6XouZrXpH042heJxq1d2m9XRpLs4Y89W5Lm2VMam5R5iclvPvy28E04LlyZDcevDPEg0ms9y+b3tnRCyqT836l50d2VK7uqFtGW7KtPcUmspey5Za5JllKT3XHC1ec+GuSnRup05xnTnOE4vMZxk4yi9dU1qu9e851TsXZlmqNGjRi21Spwppvi1GKim/QuTnfoz1039HdjcxhdU185/oq32l7MvfH3m2ujHWPs283YwrKlVenYVsUpt+EW3uz/hbJVt64ABoAAAAAAAAAAAAAAAAAAAAAAADC9L9uqytatdpOSSjTi+EqktIp+Xe/JM542vta5up9pcVZ1JdybxGPioxWkfcbH68795tLdPTFSvJefyIfnNWL/U7YTzbnlfUm6U3DR8ivjUhJcS0pYrh444lGpSTy8a+Xf7u8vK1RNfJSa3nnxylpw5+pj+1mliPFvC8SLfGsbVfH3Y5vgSf8PmTS1x3+LMg7HG5nDlnPil/UltqTeXpjLXL+pOm7W1O1K0aKLtQSJUjdMe66s+nN1QuLa1qVN+1q1I0d2o9503LSO5Lilvbqxw17joE44rV3GUXF4lGSkn4Sjhp+p1t0e2nG5tba4jwr0adXHg5RTafmnle4jJeLIgAlQAAAAAAAAAAAAAAAAAAAAA0J1t33abRqJPSjTpUfek5v41Me48RGXtcz0PTuae0L7/AB5r0wvwPNy4nonI5Xq6aIS7wmR3kaxJUWEUaPErVH6a/D/dEmhm9t0qVI51LejHRr3laMsEkVxxxxJr+HLfLg/Qy2QkUahLN4WRvZ1Kd0/ZZgx8H7WXy9TozqOv+02aqbeXb1qtLlGT7SPwqfA5woPMn5G5eoDaGK15b5+XTp10vOEtyXwnD0Od4qdbsABKwAAAAAAAAAAAAAAAAAAACncT3YTl4Rk/RAcu7cuHUr3FTPy61aeec2zDXNdrHAvZTzl+OpjNpzjuaZzlHe8cmRp1cxT8iG93eWS1tJZil+9j4ZK8n7WP3WNidzb4tvHBeGcZ+5egySEMmCMmUZ1JYcU3iXFJuOeeOJPWeEiimZRI7hp43V6lG4u9NYtd3HJLn2nzZQv33cibWoWUll/ee66rNodjtWzfzajnby5VItL+dQPCWa1MtY13TrUKqz+iq0qufqTU/wABOH9dfglpzTSa4NJrkyYh0AAAAAAAAAAAAAAAAAAAMF052krewvKreGqM4R/xJrcgvtSRnTX/AF2VnGwh9GVxTUtM6KM5L4pGzrLxomNPC3m9DD3tbeWC/rzjN5lJYXBcFzMbd0tcxxrxWdDpkiMlsm2n2Tq4fZ9sqW93dpub279nUqyf6T3NHtuilCNz0euoKnFVLG5dxvrXfTjmTb8VTlNfwxPE0lmUn4fdjIxvhUZwaWe7Ky/DPAqwp6IoyecavdTT3e7K7/iVLuq1HQ2fpfxbXVTLJ1QagpPGPZys6rPDPMt6cXlZ5k86s2msvc0ePHd4ehN2RaR1kvPBl7/YFWns131SOI3N3SpUU+LpwhVcqn1W8JeO6+7Bg5S1evCMtfdhHRPSLY9PauwraUZU6O7Qo3UXjMIOnT9uOI9yW8vLBNVHPVnSW6n3+HErTnFrdzjPEkoUILGW892rWnnrx8kTVYt6fetfUpLrTotcKpZ2c08qVtQlnnTiZQ8Z1PVpS2RZb3GKrU8+MYVqkF8Ipe49mc3QAAAAAAAAAAAAAAAAAAA8b1t7/wDyy4cEniVFyzFSxDtI5a8O7XwyeyLPbGz4XFCvbz+RWpVKUvJTi45XnqbCuT4ub1Tpc8a/Esrvcin8iUnwUVon4sym1tnzpVp201h0pSjUXi4vHo+PvMbfUox4LVvhw0Olc2w7fbtKfR2FGOKVSncKjUhT9jtZ72+nPx3qe9J+cFyPJ28F4L0LbZFF9niWcSlv7udFhYTx48dfMua+YQlJatLRNaG4zUZbtUqUo+C+4ta9HLS+a97PNLKLySbjnTKi5Pwwll650KNSTSWfpPRZl83Hh5i2Vsixtabm2m+Czz1wS1qcsY0x4cCa1rqDy95+zriPDEn/AFFxeU5NuL7+DWNSZrRerCpDHd8DZ+wtqbnRi8gp6yqdkk3wjXrKEox9ym8fvGt6kkynZey5pN7st2TjnRuOUsry3njmzNNlXsYRSS9rhz/3LOpcJdzwi9lWSWq5LJc9FthTvrqhbLRVZ+0/o00nKb+ynjzwVWR0n1f7PdDZ1lSfFUYTkv3qmakl6zZ6AkpU1GMYrhFKKXklhE5ydAAAAAAAAAAAAAAAAAAAAABo7rs2T2d5TuUvZuKSi8L9rTeHnzcZQ+yzV9ekpS1zrpodNdYvR53tlUpxWatP9NS85xT9n+JNr3nN1J6rC49+OC/A6Y+xF6u7WGEl4LAvlmEuRFEKjymjqhKnlY1w8NrLw1x1XeHnuIqLwmvAlqVcGClWkY2vbJvK8UXVWWopoi+tY6UJR0bzx5kLNZqZ+jj45/oVtoSw5e8n2Za4hKbz7S/HQnXrVSrlPKSa5dx7rqPpue1YyfCnbV58OGsIfnZ4a4rcF3rizb//AOe7HMb25a1cqdvF+SW/JL7UPQ3JsbiABzWAAAAAAAAAAAAAAAAAAAAABzT0w6O1LG7q0nBqlJyqUamPZlTbeEn9KPBrl4nSxp/r1us1LKl9GFao/wCJwiv8rLw6nLjV05645Mmi+JJuZk3yRGWmTq5q9OWmEm3rr3RSWcy8EYp3Lk844k93roU6LwR7tSMk8r0K9Snu4T7840xnGMvlqUZPVMRjq33j+ix2hHM91fOkl8TLXCxFRXdjTl5mI2hneytGnoyWO0J8J6+fB/6mb0Ks3rrx/wDuB0h1LW0YbJt2k06k7ipJvvl2so55YjE502dQderSpQ1lVqQpJeDnJR1XvOt9ibMhbW9C3ptuFGnGmpPWUsLWUvNvLfmyaqL4AEqAAAAAAAAAAAAAAAAAAAAAA0H1xXO/tKcf7KjRp+/Wb/zm/Dmjp1d9rtC9n/fzguUPY/KXh1OXGJitClX/ABI7xSqyydahRuHwKcGTVnwJIENTz7iZNYfkiSZO44i/qvT3GixuflMoypFarxIJkNbJ6g7ahO9rKpTpyqQoxrUpyinKEoTUZODfB/pF6HQRzZ1LXW5tags/radej6x7T/1nSZNVAAGNAAAAAAAAAAAAAAAAAAAAAEJSwm33anJ1xXc5ym+M5Sm35ybb+86i6QXPZ2tzU+hQrT+zBs5XjpheGEdMEZJ5MpNk83oSFpUqpJnUjV4kIrUlq4hDPEhXkt2X1ZfcM6CrHEJfVl9xrGOb4ECC4IiiFM90Cuuy2jYT8LmlH3TfZ/nOrzji0rblSnNfs5wqfZkpfgdiwllJ+KT9Sa2JgAYoAAAAAAAAAAAAAAAAAAAAAeY6zK+5sy9f0qXZ/bkofic2ZOguuSrjZlRfTq0I/wA6l+U59wdcOIyRnwJETMlSKSpORMpoj2TIxoeJjU9KOSN18if1ZfcVN7C0KFz+rn9WRrGMhwJkSUuBOkc1DjlPzTR110Xu+1s7Or/a21vU+1Ti/wATkhHUHVbX39k7Pf0aKp/9tuH5TK2PVAAlQAAAAAAAAAAAAAAAAAAAAA1x151sWVCH07mP8sJs0a0bd6+7r/oaXj29XPLciv8AMzUZ1x455dSthEJB5RTFbeQZQ3vIb42KsolK7/Vz5Ee0ZJdfq5cvxMoxlHgVkU6SKiRCkTozqPq52TRX0K1zH/yyl+Y5zZv7qCqSez6qaajG6qbssYUk4QbcX34llc0Zk2NmAAlQAAAAAAAAAAAAAAAAAAAAAxfSHYFte0uyuIby1cZLScJfShLuZpbpP1W3tu3Kgv8AiaXc4rFVL96Hfzj6I36DZlYyzbkitQlCThNShOPGEouMlzi9UU2jrDaGzKFeO7WpUqkfCcFP0zwPL3vVfsmpl9jOm/7utOK+y218C/tPy52aeSZI3hcdTVi/kV7uPk3TmvjEsK/UrH5l7JfWt1L7po36h81p9YJbvG5LkbVn1M3C+Td0HzpSh9zZcbF6pK8LijO4naVaEZZqUvblvxw9N1xw9ccX3D6mmarRqmlxaXvwes6PdANpXmHSt5Qpv9tWzRhjxWVvS9yZ0nY7Bs6OOytranjhuUIQx6IyJz2rTWHRfqbtKOJ3c3c1F+zx2dFc45bn73jyNmUKMYRUYRjGMUkoxSikl3JLgicGKAAAAAAAAAAAAAAAAAAAAAAAAAAAIMACKAAAAAQIgAAAAAAAAAAAAAAAAAf/2Q==" alt="Icon representing men's shoes category" class="mb-2" onerror="this.onerror=null; this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/53f0a2fe-f749-4969-8a0a-7834f673f8f9.png';" />
+        <span class="text-sm font-medium">long coat</span>
+      </div>
+      <div class="flex flex-col items-center cursor-pointer hover:text-purple-600 transition">
+        <img src=" data:image/jpeg;base64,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" alt="Icon representing women's shoes category" class="mb-2" onerror="this.onerror=null; this.src='https://placehold.co/80x80?text=Image+not+available';" />
+        <span class="text-sm font-medium"> i phone 16 pro</span>
+      </div>
+      <div class="flex flex-col items-center cursor-pointer hover:text-purple-600 transition">
+        <img src=" data:image/jpeg;base64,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" alt="Icon representing kids shoes category" class="mb-2" onerror="this.onerror=null; this.src='https://placehold.co/80x80?text=Image+not+available';" />
+        <span class="text-sm font-medium">bracelets</span>
+      </div>
+      <div class="flex flex-col items-center cursor-pointer hover:text-purple-600 transition">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c60f0392-7f63-4aeb-9ef2-4429d3d26c99.png" alt="Icon representing sports shoes category" class="mb-2" onerror="this.onerror=null; this.src='https://placehold.co/80x80?text=Image+not+available';" />
+        <span class="text-sm font-medium">Sports shoe</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature Promo Banner -->
+  <section class="max-w-7xl mx-auto mt-12 bg-gradient-to-r from-gray-900 via-gray-800 to-gray-900 rounded-xl p-10 flex flex-col md:flex-row items-center justify-between text-white shadow-lg">
+    <div class="md:w-1/2 mb-8 md:mb-0">
+      <h2 class="text-3xl font-extrabold mb-4">Enhance Your Footwear Experience</h2>
+      <p class="text-lg mb-6 max-w-md">Discover the latest shoe technology, trendy designs, and unmatched comfort all at your fingertips.</p>
+      <div class="flex space-x-4">
+        <button aria-label="Download on Apple" class="bg-white text-gray-900 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">App Store</button>
+        <button aria-label="Download on Google Play" class="bg-white text-gray-900 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">Google Play</button>
+      </div>
+    </div>
+    <div class="md:w-1/2 flex justify-center">
+      <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b8bf85f8-0652-4726-a155-475419b8d3b5.png" alt="A futuristic sneaker showing advanced technology design glowing in dark" class="rounded-lg shadow-xl max-w-full h-auto" onerror="this.onerror=null; this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b82bc812-09b8-4ab1-a6f6-6a42555ee03e.png';" />
+    </div>
+  </section>
+
+  <!-- Explore Our Products -->
+  <section class="max-w-7xl mx-auto p-6 mt-12">
+    <div class="mb-6 flex justify-between items-center">
+      <h2 class="text-xl font-semibold text-gray-800">Explore Our Products</h2>
+      <button class="text-purple-600 font-semibold hover:underline focus:outline-none">See More</button>
+    </div>
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-8">
+      <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition cursor-pointer text-center">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/f5252f96-dd2a-4e26-89a3-00b05287ee13.png" alt="Pair of orange basketball sneakers on white background" class="mx-auto mb-3 rounded object-contain" onerror="this.onerror=null; this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e906bd42-96e6-40bc-8705-25584fadcad3.png';" />
+        <h3 class="font-semibold text-gray-900">Pro Dunk 360</h3>
+        <p class="text-purple-600 font-bold">$130.00</p>
+      </div>
+      <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition cursor-pointer text-center">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1ec920f2-e659-4e60-a177-3ce0945c3773.png" alt="Gray casual slip-on shoes on white background" class="mx-auto mb-3 rounded object-contain" onerror="this.onerror=null; this.src='https://placehold.co/180x180?text=Image+not+available';" />
+        <h3 class="font-semibold text-gray-900">Cloud Walkers</h3>
+        <p class="text-purple-600 font-bold">$68.00</p>
+      </div>
+      <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition cursor-pointer text-center">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/0e7958bd-7b02-444c-a4b1-342d7205bfed.png" alt="Pair of brown leather boots positioned angled on white background" class="mx-auto mb-3 rounded object-contain" onerror="this.onerror=null; this.src='https://placehold.co/180x180?text=Image+not+available';" />
+        <h3 class="font-semibold text-gray-900">Trail Blazer Boots</h3>
+        <p class="text-purple-600 font-bold">$140.00</p>
+      </div>
+      <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition cursor-pointer text-center">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/201d5b2e-cf3e-472f-87b3-9add7ece3447.png" alt="Lightweight black running shoes with white soles on white background" class="mx-auto mb-3 rounded object-contain" onerror="this.onerror=null; this.src='https://placehold.co/180x180?text=Image+not+available';" />
+        <h3 class="font-semibold text-gray-900">Speedster Pro</h3>
+        <p class="text-purple-600 font-bold">$90.00</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- New Arrival -->
+  <section class="max-w-7xl mx-auto bg-white rounded-lg shadow mt-16 p-6 md:p-12">
+    <div class="flex flex-col md:flex-row items-center justify-between space-y-6 md:space-y-0 md:space-x-12">
+      <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b73ca6ce-140c-4594-8640-ed397b973d04.png" alt="Limited edition black and white sneakers on pedestal with soft shadows" class="rounded-lg shadow-lg max-w-full h-auto" onerror="this.onerror=null; this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/bba320c7-60b5-45c7-b8b6-644a3c1a3bcd.png';" />
+      <div class="max-w-lg">
+        <h2 class="text-3xl font-extrabold mb-4 text-gray-900">Limited Edition: Black & White Series</h2>
+        <p class="text-gray-700 mb-6">Experience the perfect blend of classic style and modern comfort. Available now — grab yours before they're gone.</p>
+        <button class="bg-purple-700 hover:bg-purple-800 text-white font-semibold px-8 py-3 rounded-lg drop-shadow-lg transition focus:outline-none">Shop Limited Edition</button>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    let cartCount = 0;
+
+    function addToCart() {
+      cartCount++;
+      document.getElementById('cart-count').innerText = cartCount;
+      alert("Item added to cart!");
+    }
+
+    function showCartAlert() {
+      alert("You have " + cartCount + " items in your cart.");
+    }
+
+  </script>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-400 mt-20">
+    <div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-4 gap-10">
+      <div>
+        <h3 class="text-white font-bold text-lg mb-4">ShoeStore</h3>
+        <p class="text-sm max-w-xs">Your favorite destination for trendy, comfortable, and high-performance shoes. Step up your style game with us.</p>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-3">Explore</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:text-white transition">Men's Shoes</a></li>
+          <li><a href="#" class="hover:text-white transition">Women's Shoes</a></li>
+          <li><a href="#" class="hover:text-white transition">Kids' Shoes</a></li>
+          <li><a href="#" class="hover:text-white transition">New Arrivals</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-3">Support</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:text-white transition">Contact Us</a></li>
+          <li><a href="#" class="hover:text-white transition">Shipping & Returns</a></li>
+          <li><a href="#" class="hover:text-white transition">FAQs</a></li>
+          <li><a href="#" class="hover:text-white transition">Size Guide</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-3">Stay Connected</h4>
+        <p class="text-sm mb-4 max-w-xs">Subscribe to our newsletter for latest updates, promotions, and new releases.</p>
+        <form class="flex">
+          <input type="email" placeholder="Your email" aria-label="Email address" class="rounded-l-md px-3 py-2 w-full text-gray-900" />
+          <button class="bg-purple-700 hover:bg-purple-800 text-white px-4 py-2 rounded-r-md font-semibold">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="border-t border-gray-800 mt-6 py-6 text-center text-sm text-gray-500">
+      © 2024 ShoeStore. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>
